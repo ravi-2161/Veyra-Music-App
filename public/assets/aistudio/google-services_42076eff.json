@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "452761626091",
+    "project_id": "veyra-296a7",
+    "storage_bucket": "veyra-296a7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:452761626091:android:5ff7643e42a4ef161da5ae",
+        "android_client_info": {
+          "package_name": "com.aistudio.veyramusic.xqvnkz"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "452761626091-bv4lhbt218m5rlukpu1j26l5b5ugnr81.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBFFN0PN8NG-9n2idHSqPyLwBZ2gER8Y-Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "452761626091-bv4lhbt218m5rlukpu1j26l5b5ugnr81.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

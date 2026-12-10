@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Veyra - Explore</title>
+<!-- Google Fonts: Plus Jakarta Sans -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS CDN -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Theme Configuration -->
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "error": "#ffb4ab",
+            "on-error": "#690005",
+            "on-background": "#e7e0e9",
+            "on-secondary": "#003824",
+            "primary": "#4dfd7d",
+            "primary-container": "#1fdf64",
+            "on-surface-variant": "#bbcbb8",
+            "surface": "#141219",
+            "surface-bright": "#3b383f",
+            "background": "#141219",
+            "surface-container-high": "#2b2930",
+            "secondary-fixed-dim": "#4edea3",
+            "secondary-container": "#00a572",
+            "secondary-fixed": "#6ffbbe",
+            "surface-tint": "#29e468",
+            "on-primary-fixed-variant": "#00531f",
+            "secondary": "#4edea3",
+            "on-surface": "#e7e0e9",
+            "on-secondary-fixed-variant": "#005236",
+            "error-container": "#93000a",
+            "primary-fixed-dim": "#29e468",
+            "inverse-primary": "#006e2c",
+            "on-tertiary-fixed-variant": "#653e00",
+            "inverse-surface": "#e7e0e9",
+            "surface-container": "#211e25",
+            "tertiary-container": "#ffb34e",
+            "outline": "#859583",
+            "on-primary-container": "#005d24",
+            "surface-container-lowest": "#0f0d13",
+            "surface-container-highest": "#36333a",
+            "on-primary": "#003913",
+            "on-tertiary-container": "#714600",
+            "on-secondary-container": "#00311f",
+            "surface-variant": "#36333a",
+            "inverse-on-surface": "#322f36",
+            "outline-variant": "#3c4a3c",
+            "surface-dim": "#141219",
+            "tertiary-fixed-dim": "#ffb95f",
+            "on-error-container": "#ffdad6",
+            "tertiary-fixed": "#ffddb8",
+            "on-tertiary": "#472a00",
+            "on-tertiary-fixed": "#2a1700",
+            "surface-container-low": "#1d1a21",
+            "primary-fixed": "#68ff89",
+            "tertiary": "#ffd7ab",
+            "on-secondary-fixed": "#002113",
+            "on-primary-fixed": "#002108"
+          },
+          "borderRadius": {
+            "DEFAULT": "1rem",
+            "lg": "2rem",
+            "xl": "3rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-2xl": "3rem",
+            "margin-mobile": "1rem",
+            "space-xs": "0.25rem",
+            "gutter-mobile": "0.75rem",
+            "gutter": "1rem",
+            "space-md": "1rem",
+            "space-lg": "1.5rem",
+            "space-xl": "2rem",
+            "margin": "1.25rem",
+            "space-sm": "0.5rem"
+          },
+          "fontFamily": {
+            "headline-md": ["Plus Jakarta Sans"],
+            "label-lg": ["Plus Jakarta Sans"],
+            "display": ["Plus Jakarta Sans"],
+            "body-sm": ["Plus Jakarta Sans"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "headline-lg-mobile": ["Plus Jakarta Sans"],
+            "label-sm": ["Plus Jakarta Sans"],
+            "label-md": ["Plus Jakarta Sans"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "tamil-headline": ["Plus Jakarta Sans"],
+            "tamil-body": ["Plus Jakarta Sans"],
+            "body-md": ["Plus Jakarta Sans"],
+            "headline-lg": ["Plus Jakarta Sans"]
+          },
+          "fontSize": {
+            "headline-md": ["20px", {"lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+            "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "700"}],
+            "display": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.03em", "fontWeight": "800"}],
+            "body-sm": ["12px", {"lineHeight": "16px", "fontWeight": "400"}],
+            "headline-sm": ["17px", {"lineHeight": "24px", "fontWeight": "600"}],
+            "headline-lg-mobile": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+            "label-sm": ["10px", {"lineHeight": "14px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+            "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600"}],
+            "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+            "tamil-headline": ["22px", {"lineHeight": "32px", "fontWeight": "700"}],
+            "tamil-body": ["14px", {"lineHeight": "22px", "fontWeight": "400"}],
+            "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+            "headline-lg": ["30px", {"lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface-container-lowest text-on-surface antialiased min-h-screen flex justify-center selection:bg-primary selection:text-on-primary">
+<!-- Mobile Shell Simulation Frame -->
+<div class="w-full max-w-md bg-surface-container-lowest min-h-screen relative flex flex-col pb-28 shadow-2xl overflow-x-hidden border-x border-outline-variant/10">
+<!-- Ambient Bioluminescent Glows -->
+<div class="absolute -top-16 -right-16 w-64 h-64 bg-primary-container/10 rounded-full blur-[100px] pointer-events-none"></div>
+<div class="absolute top-96 -left-20 w-56 h-56 bg-secondary/5 rounded-full blur-[90px] pointer-events-none"></div>
+<!-- Status Bar -->
+<div class="relative z-50 flex items-center justify-between px-6 pt-3 pb-2 text-on-surface">
+<span class="font-headline-sm text-headline-sm font-semibold tracking-tight text-xs">9:41</span>
+<div class="flex items-center space-x-1.5">
+<span class="material-symbols-outlined text-[15px]" data-icon="signal_cellular_4_bar">signal_cellular_4_bar</span>
+<span class="material-symbols-outlined text-[15px]" data-icon="wifi">wifi</span>
+<span class="material-symbols-outlined text-[16px] -rotate-90" data-icon="battery_full">battery_full</span>
+</div>
+</div>
+<!-- Top Navigation Header -->
+<header class="sticky top-0 z-40 bg-surface-container-lowest/80 backdrop-blur-xl px-margin-mobile py-space-sm flex items-center justify-between">
+<div class="flex items-center space-x-2">
+<span class="material-symbols-outlined text-primary text-2xl" data-icon="graphic_eq">graphic_eq</span>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile font-bold tracking-tight text-on-surface">Explore</h1>
+</div>
+<button aria-label="Notifications" class="w-10 h-10 rounded-full bg-surface-container-low/70 flex items-center justify-center text-on-surface hover:text-primary transition-colors border border-outline-variant/20 active:scale-95">
+<span class="material-symbols-outlined text-xl" data-icon="notifications">notifications</span>
+</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 px-margin-mobile pt- space-y-space-lg">
+<!-- Search Capsule Input -->
+<section class="relative">
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-4 text-on-surface-variant text-xl pointer-events-none" data-icon="search">search</span>
+<input class="w-full h-12 pl-12 pr-4 bg-surface-container-low/80 border border-outline-variant/25 rounded-full font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant/60 focus:outline-none focus:border-primary-container focus:ring-1 focus:ring-primary-container transition-all backdrop-blur-md shadow-inner" placeholder="Search songs, artists, albums..." type="text"/>
+</div>
+</section>
+<!-- Featured Promo Banner: Discover New Music -->
+<section class="relative overflow-hidden rounded-2xl bg-gradient-to-br from-surface-container-high/90 via-surface-container to-surface-container-low border border-outline-variant/25 p-5 shadow-[0_12px_28px_-6px_rgba(0,0,0,0.5)]">
+<!-- Abstract Gopuram & Cyber Wave ambient overlay -->
+<div class="absolute -right-8 -bottom-10 w-44 h-44 bg-primary/10 rounded-full blur-2xl pointer-events-none"></div>
+<div class="absolute inset-0 opacity-10 bg-[radial-gradient(#4dfd7d_1px,transparent_1px)] [background-size:12px_12px] pointer-events-none"></div>
+<div class="relative z-10 flex items-center justify-between">
+<div class="space-y-1 pr-3 max-w-[210px]">
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">
+<span class="material-symbols-outlined text-sm" data-icon="auto_awesome">auto_awesome</span> Featured
+            </span>
+<h2 class="font-headline-sm text-headline-sm font-bold text-on-surface leading-tight">Discover New Music</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Explore millions of songs curated for your soul</p>
+</div>
+<!-- Play Action Button with Aura -->
+<button aria-label="Play Discover Mix" class="w-13 h-13 p-3.5 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shadow-[0_0_24px_rgba(31,223,100,0.4)] active:scale-90 transition-transform duration-150 hover:bg-primary shrink-0">
+<span class="material-symbols-outlined text-2xl fill-1" data-icon="play_arrow" data-weight="fill" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</button>
+</div>
+<!-- Dynamic Waveform Decorative Track Indicator -->
+<div class="mt-4 pt-3 border-t border-outline-variant/20 flex items-center justify-between text-on-surface-variant/70 font-label-sm text-label-sm">
+<span class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+            Fresh Tamil Beats &amp; Global Fusion
+          </span>
+<span class="material-symbols-outlined text-base" data-icon="graphic_eq">graphic_eq</span>
+</div>
+</section>
+<!-- Category Quick Chips / Pills Grid -->
+<section>
+<div class="grid grid-cols-4 gap-2.5">
+<!-- Charts -->
+<div class="group flex flex-col items-center justify-center p-3 rounded-xl bg-surface-container-low/70 border border-outline-variant/20 hover:border-primary/40 transition-all duration-200 active:scale-95 cursor-pointer">
+<div class="w-10 h-10 rounded-full bg-primary/10 text-primary flex items-center justify-center mb-1.5 group-hover:bg-primary group-hover:text-surface transition-colors shadow-sm">
+<span class="material-symbols-outlined text-xl" data-icon="music_note">music_note</span>
+</div>
+<span class="font-label-md text-label-md font-medium text-on-surface">Charts</span>
+</div>
+<!-- Artists -->
+<div class="group flex flex-col items-center justify-center p-3 rounded-xl bg-surface-container-low/70 border border-outline-variant/20 hover:border-primary/40 transition-all duration-200 active:scale-95 cursor-pointer">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest text-secondary flex items-center justify-center mb-1.5 group-hover:bg-secondary group-hover:text-surface transition-colors shadow-sm">
+<span class="material-symbols-outlined text-xl" data-icon="person">person</span>
+</div>
+<span class="font-label-md text-label-md font-medium text-on-surface">Artists</span>
+</div>
+<!-- Albums -->
+<div class="group flex flex-col items-center justify-center p-3 rounded-xl bg-surface-container-low/70 border border-outline-variant/20 hover:border-primary/40 transition-all duration-200 active:scale-95 cursor-pointer">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest text-tertiary-container flex items-center justify-center mb-1.5 group-hover:bg-tertiary-container group-hover:text-surface transition-colors shadow-sm">
+<span class="material-symbols-outlined text-xl" data-icon="album">album</span>
+</div>
+<span class="font-label-md text-label-md font-medium text-on-surface">Albums</span>
+</div>
+<!-- Genres -->
+<div class="group flex flex-col items-center justify-center p-3 rounded-xl bg-surface-container-low/70 border border-outline-variant/20 hover:border-primary/40 transition-all duration-200 active:scale-95 cursor-pointer">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest text-on-surface-variant flex items-center justify-center mb-1.5 group-hover:bg-primary group-hover:text-surface transition-colors shadow-sm">
+<span class="material-symbols-outlined text-xl" data-icon="grid_view">grid_view</span>
+</div>
+<span class="font-label-md text-label-md font-medium text-on-surface">Genres</span>
+</div>
+</div>
+</section>
+<!-- Section: Trending Now -->
+<section class="space-y-space-sm">
+<div class="flex items-center justify-between pb-1">
+<h2 class="font-headline-sm text-headline-sm font-bold text-on-surface flex items-center gap-1.5">
+<span>Trending Now</span>
+<span class="inline-block w-1.5 h-1.5 rounded-full bg-primary"></span>
+</h2>
+<button class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors">See All</button>
+</div>
+<div class="space-y-2">
+<!-- Item 1: Tamil Hits -->
+<div class="group flex items-center justify-between p-2.5 rounded-xl bg-surface-container-low/50 hover:bg-surface-container-high/60 border border-outline-variant/15 transition-all cursor-pointer">
+<div class="flex items-center space-x-3.5">
+<div class="relative w-12 h-12 rounded-lg overflow-hidden shrink-0 border border-outline-variant/20 shadow-md">
+<img alt="Tamil Hits" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Vibrant modern Tamil cinema music album cover featuring glowing neon typography, silhouette of Dravidian temple Gopuram towers illuminated by sharp emerald cyber spotlights, deep obsidian atmospheric background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuANHL5gPaYk2CDck5JP5rWGpAy71NxfZgo-wgzzXWE6Q65wpw4M29A3C8NK9-qBGpmFLLMHhZhZvfyu_b4ux5sSWQ277KPwYeUegLj9m0KMqC_ibDGgDpxptogt_YtgQgAAev-8poXaCCmn7nf2l18V3AwNrEp7eD895fAS49Svu_oHn4aZ5FJgouK1JVOlNiLZVS8XhNvCeooVU9UaIobt-pkXMlNDB-GIrrBgEhBfDHbGp_PnzuCY"/>
+</div>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md font-bold text-on-surface group-hover:text-primary transition-colors">Tamil Hits</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Top chartbusters &amp; Kollywood anthems</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-xl group-hover:translate-x-1 group-hover:text-primary transition-all" data-icon="chevron_right">chevron_right</span>
+</div>
+<!-- Item 2: Romantic Vibes -->
+<div class="group flex items-center justify-between p-2.5 rounded-xl bg-surface-container-low/50 hover:bg-surface-container-high/60 border border-outline-variant/15 transition-all cursor-pointer">
+<div class="flex items-center space-x-3.5">
+<div class="relative w-12 h-12 rounded-lg overflow-hidden shrink-0 border border-outline-variant/20 shadow-md">
+<img alt="Romantic Vibes" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Moody cinematic South Asian romance music cover, subtle bokeh with warm amber streetlights and soft jade emerald rim lighting over two silhouettes listening to music in Chennai monsoon rain." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYPooc2i4X8JSDkSiDRKrpy5moYoW9JHj-ueJFc-3S9Z22zV_3YutlUW5cMq8CtsH6S64OTtr8-4j4MPAjHvdZoTGh8WQNBUwqQbpYVS3eZuTrQ66ZO9Cx4gugM4nc1xHS8q_fofBXQzzjHxYcNnvZEsk33CqX6SNMpVVJbBt23SAo-R0jriuF6BUkVRPdn8qwMgHTuUynenTu0o17lW_1uXydPJg2V7mniVJWeV_iaeAIKLiQbtD9"/>
+</div>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md font-bold text-on-surface group-hover:text-primary transition-colors">Romantic Vibes</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Soulful melodies &amp; rain duets</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-xl group-hover:translate-x-1 group-hover:text-primary transition-all" data-icon="chevron_right">chevron_right</span>
+</div>
+<!-- Item 3: Workout Playlist -->
+<div class="group flex items-center justify-between p-2.5 rounded-xl bg-surface-container-low/50 hover:bg-surface-container-high/60 border border-outline-variant/15 transition-all cursor-pointer">
+<div class="flex items-center space-x-3.5">
+<div class="relative w-12 h-12 rounded-lg overflow-hidden shrink-0 border border-outline-variant/20 shadow-md">
+<img alt="Workout Playlist" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="High energy cyber-kinetic fitness album artwork with bold neon green light streaks, thunderous visual bass pulses, dark graphite background with sharp geometric angular cuts." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDClJo9tPd4GZ9DNHJwaF7LoEmcDgcUNGbZcyx_mQ6XVYB11dcGaqr0mO8dRITNI-HF4jt16yXnBE9vI5mS1HoHYnOl4jQtWnzvAu2SoXtE5O5eFpecrGJ2wO0UVVwTpDlYrp2qd_ZO4GMxYigARi2WljJgvX9rxT5HhK33H1-Hpf4Ohb_16LXdrJnrjG6C-LjRHrhmEHCbxhBGX9PNVh1MIjwx-AsDcXJvoGTSYb6PZa834HdBGKo4"/>
+</div>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md font-bold text-on-surface group-hover:text-primary transition-colors">Workout Playlist</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">High-octane kuthu &amp; electro beats</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-xl group-hover:translate-x-1 group-hover:text-primary transition-all" data-icon="chevron_right">chevron_right</span>
+</div>
+<!-- Item 4: Chill Vibes -->
+<div class="group flex items-center justify-between p-2.5 rounded-xl bg-surface-container-low/50 hover:bg-surface-container-high/60 border border-outline-variant/15 transition-all cursor-pointer">
+<div class="flex items-center space-x-3.5">
+<div class="relative w-12 h-12 rounded-lg overflow-hidden shrink-0 border border-outline-variant/20 shadow-md">
+<img alt="Chill Vibes" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Deep ambient lofi acoustic album cover showing traditional veena strings infused with glowing futuristic neon cyber patterns against midnight indigo night sky." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVGAsVEmkzqVWP7ypW8ezizimEfxCCdv48J1skkcywWaZLAs3gjqXtt0dBTEj0JZ8gn1hfByEDCjzyqlybSGKO-NIfSu1qu88eVo17LMrkbfW5SnVYwy0JM7vgH-qBbqsWGtJHI4GlWNgMzlp8w87frTv4UHyghkhvaDdzyrqsMjzqDVie2Aec8WOiqYu85f5KgkOPkoYpp7f5X1HqjIVs7LuSbh-QOzQAs8fHYu644ilrK7oJ2YdE"/>
+</div>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md font-bold text-on-surface group-hover:text-primary transition-colors">Chill Vibes</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Lo-fi acoustic fusion &amp; late night drift</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-xl group-hover:translate-x-1 group-hover:text-primary transition-all" data-icon="chevron_right">chevron_right</span>
+</div>
+</div>
+</section>
+<!-- Section: Top Artists -->
+<section class="space-y-space-sm pb-6">
+<div class="flex items-center justify-between">
+<h2 class="font-headline-sm text-headline-sm font-bold text-on-surface">Top Artists</h2>
+<a class="font-label-sm text-label-sm font-semibold text-primary hover:underline" href="#">See All</a>
+</div>
+<!-- Horizontal Scroll Carousel for Artists -->
+<div class="flex items-center space-x-4 overflow-x-auto pb-2 pt-1 scrollbar-none -mx-margin-mobile px-margin-mobile">
+<!-- Artist 1: Anirudh Ravichander -->
+<div class="flex flex-col items-center shrink-0 w-24 group cursor-pointer">
+<div class="relative w-20 h-20 rounded-full p-0.5 bg-gradient-to-tr from-primary to-secondary-container shadow-[0_0_16px_rgba(31,223,100,0.25)] group-hover:shadow-[0_0_22px_rgba(31,223,100,0.45)] transition-all">
+<div class="w-full h-full rounded-full overflow-hidden border-2 border-surface-container-lowest">
+<img alt="Anirudh Ravichander" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300" data-alt="Charismatic South Indian music composer Anirudh Ravichander wearing futuristic cyber ear monitors, backlit with dramatic emerald green stage spotlights, dark textured background, hyper-realistic music artist portrait." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0N5sLqKARKZ6t9EER9ntP3ufwVHGTR4RSC8tngTG6Opf5R39RZn_5Wd9PghkH1oGQa8xYG2rV352LEVdMYRXypPf0FJ9QaVAhOhYddReKoiTDtQEJ2iykwHrPyVXhqpeV51EZI7wt7ZyOTjeB1XBPyOr6m8I0usLDYz4Ikkdw5Pe3RkE9RJDBqBvLkALyOrzZeTAoT_dFj9VdZdWgO5XgZS9FMUAKtiQmhHZu9dQzM7DMlGmd9bJa"/>
+</div>
+<div class="absolute bottom-0 right-1 w-5 h-5 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center border border-surface">
+<span class="material-symbols-outlined text-[12px] font-bold" data-icon="verified">verified</span>
+</div>
+</div>
+<span class="mt-2 font-label-md text-label-md font-bold text-on-surface text-center line-clamp-1 group-hover:text-primary transition-colors">Anirudh</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Artist</span>
+</div>
+<!-- Artist 2: A.R. Rahman -->
+<div class="flex flex-col items-center shrink-0 w-24 group cursor-pointer">
+<div class="relative w-20 h-20 rounded-full p-0.5 bg-surface-container-highest group-hover:bg-primary/50 transition-all">
+<div class="w-full h-full rounded-full overflow-hidden border-2 border-surface-container-lowest">
+<img alt="A.R. Rahman" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300" data-alt="Distinguished iconic South Asian composer A.R. Rahman at an acoustic grand piano, glowing ethereal green and cyan bioluminescent ambient reflections, majestic studio atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8GKd0gLoRprsDPC704Qclbp2bf93MFfP-4mQbZdfnnArmLPZEPc9lWMKO3rF1wsFhbBjKSPDI2CIhJjpgDN5wWJu1cvwcLNz45s68RRYSiJyezQgVojFgEly7oboDriocdTOkrwA-U9FPHPFJ86R9OdNmHchQqwOOaJ9Hdbu3SnmNfyXagHdxH0C6LTIDyhniTSd2ZKB0dRrIMn-Fbma3WUnuZqF7223c38GCB-i4FI456zjyvJx8"/>
+</div>
+</div>
+<span class="mt-2 font-label-md text-label-md font-bold text-on-surface text-center line-clamp-1 group-hover:text-primary transition-colors">A.R. Rahman</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Maestro</span>
+</div>
+<!-- Artist 3: Yuvan Shankar Raja -->
+<div class="flex flex-col items-center shrink-0 w-24 group cursor-pointer">
+<div class="relative w-20 h-20 rounded-full p-0.5 bg-surface-container-highest group-hover:bg-primary/50 transition-all">
+<div class="w-full h-full rounded-full overflow-hidden border-2 border-surface-container-lowest">
+<img alt="Yuvan Shankar Raja" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300" data-alt="Modern Tamil music producer Yuvan Shankar Raja with headphones around his neck, neon ambient highlights in emerald green and dark violet, cinematic lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBk0i_ScBRWjZSRPV4EC4RhzbPWUOyXZpSnJhjStxTDlDAdHTPm3UVyuVVeIDPDsHJBOgd5Rq56JdZ6Eu4V3y6zq-2f-HVt1gjj1CgqAs2aCLrT_nXXyq61_QVVIzvd_WzbFEDQAbPDIjERZ2PvGfattGXA3bQ_7IDXiDX4__ZTxw7OUHaHwk8tLSJAeIcuH0HAG5xTa0_V5jdOl29PiN98tdoW4IYW7VzYQHe3wJbUbE-QdqtdB3nx"/>
+</div>
+</div>
+<span class="mt-2 font-label-md text-label-md font-bold text-on-surface text-center line-clamp-1 group-hover:text-primary transition-colors">Yuvan</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Artist</span>
+</div>
+<!-- Artist 4: Sid Sriram -->
+<div class="flex flex-col items-center shrink-0 w-24 group cursor-pointer">
+<div class="relative w-20 h-20 rounded-full p-0.5 bg-surface-container-highest group-hover:bg-primary/50 transition-all">
+<div class="w-full h-full rounded-full overflow-hidden border-2 border-surface-container-lowest">
+<img alt="Sid Sriram" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300" data-alt="Expressive South Indian vocalist performing passionately in front of a live acoustic microphone, moody dark background with vivid green edge highlights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkrCPm_G7mJqsva_pjWPdMLo9bD49OBIre5ayXoginD2jr7rSXl7a_QmK87Ai6KPTYIQKFz2SEXBAtO_foGLoVQKMwcNEYIljdhfYvxoEd3iJ8ZAS8fbaNOabSkxwYI-eTudCJIFp2-cGi6s-VxKf2pAgqGkx0fI6scjboYbxabOfwfl53Q0lqIKWZ7XUox0MnzSpPK3pHrLvvl1cARr248wNdq7RIFB63Jb-XqcC5I9CRQ1Y7ULaM"/>
+</div>
+</div>
+<span class="mt-2 font-label-md text-label-md font-bold text-on-surface text-center line-clamp-1 group-hover:text-primary transition-colors">Sid Sriram</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Singer</span>
+</div>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation Bar (Shared Component strictly mapped, with 'Explore' as active) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-2 py-2 h-16 pb-safe bg-surface-container-lowest/90 backdrop-blur-2xl shadow-[0_-8px_32px_rgba(0,0,0,0.7)] border-none">
+<!-- Destination 1: Home -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant gap-0.5 opacity-60 hover:text-primary transition-colors duration-200 active:scale-90" href="#">
+<span class="material-symbols-outlined text-2xl" data-icon="home">home</span>
+<span class="font-label-sm text-label-sm tracking-wider">Home</span>
+</a>
+<!-- Destination 2: Explore (ACTIVE) -->
+<a class="flex flex-col items-center justify-center text-primary gap-0.5 font-bold active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined text-2xl" data-icon="explore" data-weight="fill" style="font-variation-settings: 'FILL' 1;">explore</span>
+<span class="font-label-sm text-label-sm tracking-wider">Explore</span>
+</a>
+<!-- Destination 3: Library -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant gap-0.5 opacity-60 hover:text-primary transition-colors duration-200 active:scale-90" href="#">
+<span class="material-symbols-outlined text-2xl" data-icon="library_music">library_music</span>
+<span class="font-label-sm text-label-sm tracking-wider">Library</span>
+</a>
+<!-- Destination 4: Playlists -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant gap-0.5 opacity-60 hover:text-primary transition-colors duration-200 active:scale-90" href="#">
+<span class="material-symbols-outlined text-2xl" data-icon="queue_music">queue_music</span>
+<span class="font-label-sm text-label-sm tracking-wider">Playlists</span>
+</a>
+<!-- Destination 5: Profile -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant gap-0.5 opacity-60 hover:text-primary transition-colors duration-200 active:scale-90" href="#">
+<span class="material-symbols-outlined text-2xl" data-icon="person">person</span>
+<span class="font-label-sm text-label-sm tracking-wider">Profile</span>
+</a>
+</nav>
+</div>
+</body></html>

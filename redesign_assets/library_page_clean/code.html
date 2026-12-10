@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>VEYRA - Library</title>
+<!-- Google Fonts: Plus Jakarta Sans -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS CDN -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "tertiary-container": "#ffb34e",
+            "primary": "#4dfd7d",
+            "on-secondary-container": "#00311f",
+            "on-primary-fixed": "#002108",
+            "surface-dim": "#141219",
+            "inverse-on-surface": "#322f36",
+            "surface": "#141219",
+            "surface-container-high": "#2b2930",
+            "outline": "#859583",
+            "secondary-fixed-dim": "#4edea3",
+            "background": "#141219",
+            "surface-container": "#211e25",
+            "on-tertiary-container": "#714600",
+            "tertiary-fixed-dim": "#ffb95f",
+            "on-surface": "#e7e0e9",
+            "on-surface-variant": "#bbcbb8",
+            "outline-variant": "#3c4a3c",
+            "on-error": "#690005",
+            "on-error-container": "#ffdad6",
+            "surface-container-lowest": "#0f0d13",
+            "surface-tint": "#29e468",
+            "on-tertiary-fixed-variant": "#653e00",
+            "on-secondary": "#003824",
+            "surface-container-highest": "#36333a",
+            "tertiary": "#ffd7ab",
+            "surface-container-low": "#1d1a21",
+            "on-secondary-fixed": "#002113",
+            "inverse-surface": "#e7e0e9",
+            "on-tertiary": "#472a00",
+            "primary-fixed-dim": "#29e468",
+            "primary-fixed": "#68ff89",
+            "on-primary-container": "#005d24",
+            "surface-bright": "#3b383f",
+            "on-tertiary-fixed": "#2a1700",
+            "on-background": "#e7e0e9",
+            "on-primary-fixed-variant": "#00531f",
+            "surface-variant": "#36333a",
+            "secondary": "#4edea3",
+            "on-primary": "#003913",
+            "primary-container": "#1fdf64",
+            "inverse-primary": "#006e2c",
+            "error": "#ffb4ab",
+            "secondary-fixed": "#6ffbbe",
+            "tertiary-fixed": "#ffddb8",
+            "secondary-container": "#00a572",
+            "on-secondary-fixed-variant": "#005236",
+            "error-container": "#93000a"
+          },
+          "borderRadius": {
+            "DEFAULT": "1rem",
+            "lg": "2rem",
+            "xl": "3rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "space-xl": "2rem",
+            "space-lg": "1.5rem",
+            "space-2xl": "3rem",
+            "space-xs": "0.25rem",
+            "margin": "1.25rem",
+            "margin-mobile": "1rem",
+            "gutter": "1rem",
+            "space-sm": "0.5rem",
+            "gutter-mobile": "0.75rem"
+          },
+          "fontFamily": {
+            "body-md": ["Plus Jakarta Sans"],
+            "label-sm": ["Plus Jakarta Sans"],
+            "tamil-body": ["Plus Jakarta Sans"],
+            "display": ["Plus Jakarta Sans"],
+            "headline-lg-mobile": ["Plus Jakarta Sans"],
+            "headline-md": ["Plus Jakarta Sans"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "tamil-headline": ["Plus Jakarta Sans"],
+            "headline-lg": ["Plus Jakarta Sans"],
+            "body-sm": ["Plus Jakarta Sans"],
+            "label-md": ["Plus Jakarta Sans"],
+            "label-lg": ["Plus Jakarta Sans"],
+            "headline-sm": ["Plus Jakarta Sans"]
+          },
+          "fontSize": {
+            "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+            "tamil-body": ["14px", { "lineHeight": "22px", "fontWeight": "400" }],
+            "display": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.03em", "fontWeight": "800" }],
+            "headline-lg-mobile": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "headline-md": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "tamil-headline": ["22px", { "lineHeight": "32px", "fontWeight": "700" }],
+            "headline-lg": ["30px", { "lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "700" }],
+            "headline-sm": ["17px", { "lineHeight": "24px", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface antialiased min-h-screen selection:bg-primary-container selection:text-on-primary-container relative flex justify-center">
+<!-- Mobile Viewport Frame -->
+<div class="w-full max-w-md min-h-screen flex flex-col relative overflow-hidden bg-surface pb-24 shadow-2xl">
+<!-- Atmospheric Ambient Glow (Level 0 base) -->
+<div class="pointer-events-none absolute top-[-60px] left-1/2 -translate-x-1/2 w-[300px] h-[300px] bg-primary/10 rounded-full blur-[120px]"></div>
+<div class="pointer-events-none absolute top-[40%] right-[-100px] w-[260px] h-[260px] bg-primary-container/5 rounded-full blur-[140px]"></div>
+<!-- SHARED COMPONENT: TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-margin-mobile py-space-sm h-14 bg-surface/80 dark:bg-surface/80 backdrop-blur-xl max-w-md mx-auto right-0">
+<!-- Leading Brand Graphic -->
+<div class="flex items-center gap-space-sm">
+<button aria-label="Audio Visualizer" class="flex items-center justify-center text-primary dark:text-primary active:scale-95 transition-transform duration-150">
+<span class="material-symbols-outlined text-[24px]">graphic_eq</span>
+</button>
+<span class="font-display text-headline-md tracking-widest text-primary dark:text-primary font-extrabold uppercase">VEYRA</span>
+</div>
+<!-- Action Cluster -->
+<div class="flex items-center gap-space-sm">
+<button aria-label="Search" class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors duration-200 active:scale-95">
+<span class="material-symbols-outlined text-[22px]">search</span>
+</button>
+<button aria-label="Notifications" class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors duration-200 active:scale-95">
+<span class="material-symbols-outlined text-[22px]">notifications</span>
+</button>
+</div>
+</header>
+<!-- Main Scrollable Content Canvas -->
+<main class="flex-1 px-margin-mobile pt-20 flex flex-col gap-space-lg relative z-10">
+<!-- Page Title & Micro Motif -->
+<div class="flex items-center justify-between pt-space-xs">
+<div>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface tracking-tight">Library</h1>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Your personal audio universe</p>
+</div>
+<!-- Kolam / Gopuram Sacred Geometry Linework Motif -->
+<div class="opacity-20 flex items-center text-primary">
+<span class="material-symbols-outlined text-[28px]">all_inclusive</span>
+</div>
+</div>
+<!-- Segmented Tab Pill Filters -->
+<div class="flex items-center gap-space-sm overflow-x-auto no-scrollbar py-0.5">
+<!-- Selected Pill: Playlists -->
+<button class="flex items-center justify-center px-5 py-2 rounded-full bg-primary-container text-surface-container-lowest font-label-lg text-label-lg shadow-[0_0_16px_rgba(31,223,100,0.35)] transition-transform active:scale-95 flex-shrink-0">
+          Playlists
+        </button>
+<!-- Inactive Pill: Albums -->
+<button class="flex items-center justify-center px-5 py-2 rounded-full bg-surface-container/60 border border-outline-variant/30 text-on-surface-variant hover:text-on-surface font-label-lg text-label-lg backdrop-blur-md transition-all active:scale-95 flex-shrink-0">
+          Albums
+        </button>
+<!-- Inactive Pill: Artists -->
+<button class="flex items-center justify-center px-5 py-2 rounded-full bg-surface-container/60 border border-outline-variant/30 text-on-surface-variant hover:text-on-surface font-label-lg text-label-lg backdrop-blur-md transition-all active:scale-95 flex-shrink-0">
+          Artists
+        </button>
+</div>
+<!-- Action Area: Prominent '+ Create Playlist' Card Button -->
+<button class="w-full flex items-center justify-between p-4 rounded-xl bg-surface-container-low/70 border border-primary/30 hover:border-primary/60 transition-all duration-300 group shadow-[0_8px_24px_rgba(0,0,0,0.3)] backdrop-blur-xl active:scale-[0.98]">
+<div class="flex items-center gap-space-md">
+<div class="w-11 h-11 rounded-full bg-primary-container/10 border border-primary/40 flex items-center justify-center text-primary group-hover:bg-primary-container group-hover:text-surface-container-lowest group-hover:shadow-[0_0_16px_rgba(31,223,100,0.4)] transition-all duration-300">
+<span class="material-symbols-outlined text-[24px]">add</span>
+</div>
+<div class="text-left">
+<span class="font-label-lg text-label-lg text-on-surface block group-hover:text-primary transition-colors">Create Playlist</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Build custom flows &amp; mixtapes</span>
+</div>
+</div>
+<div class="w-8 h-8 rounded-full flex items-center justify-center text-outline group-hover:text-primary group-hover:translate-x-0.5 transition-all">
+<span class="material-symbols-outlined text-[20px]">chevron_right</span>
+</div>
+</button>
+<!-- Liked Songs Row Item -->
+<div class="w-full flex items-center justify-between p-3.5 rounded-xl bg-surface-container-low/40 border border-outline-variant/20 hover:bg-surface-container/40 transition-colors cursor-pointer group active:scale-[0.99]">
+<div class="flex items-center gap-space-md">
+<!-- Heart Icon Container with subtle gradient & glow -->
+<div class="w-12 h-12 rounded-lg bg-gradient-to-br from-primary-container to-secondary-container flex items-center justify-center text-on-primary-container shadow-[0_4px_16px_rgba(31,223,100,0.25)] flex-shrink-0">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</div>
+<div class="flex flex-col text-left">
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold group-hover:text-primary transition-colors">Liked Songs</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">0 songs</span>
+</div>
+</div>
+<div class="flex items-center text-outline group-hover:text-on-surface transition-colors">
+<span class="material-symbols-outlined text-[20px]">chevron_right</span>
+</div>
+</div>
+<!-- Subtle Motif Separator -->
+<div class="relative flex items-center justify-center my-space-xs">
+<div class="w-full border-t border-outline-variant/20"></div>
+<div class="absolute px-3 bg-surface text-primary/40 text-xs">
+<span class="material-symbols-outlined text-[14px]">adjust</span>
+</div>
+</div>
+<!-- Clean Empty State for Playlists -->
+<div class="flex-1 flex flex-col items-center justify-center text-center px-4 py-8 rounded-2xl bg-surface-container-lowest/60 border border-outline-variant/15 relative overflow-hidden">
+<!-- Ambient radial glow behind music note -->
+<div class="absolute w-44 h-44 bg-primary/10 rounded-full blur-3xl pointer-events-none"></div>
+<!-- Sleek Icon Container with Soft Glow -->
+<div class="relative w-20 h-20 rounded-full bg-surface-container-high/90 border border-primary/30 flex items-center justify-center text-primary mb-space-md shadow-[0_0_28px_rgba(31,223,100,0.25)]">
+<span class="material-symbols-outlined text-[36px]" style="font-variation-settings: 'FILL' 1;">music_note</span>
+<!-- Micro orbital indicator ring -->
+<div class="absolute inset-0 rounded-full border border-primary/20 animate-ping opacity-25"></div>
+</div>
+<!-- Typography Cluster -->
+<h2 class="font-headline-md text-headline-md text-on-surface mb-space-xs tracking-tight">Your library is empty</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xs leading-relaxed mb-space-lg">
+          Playlists you create or follow will appear here.
+        </p>
+<!-- Primary Call to Action Button -->
+<button class="flex items-center justify-center gap-space-sm px-6 py-3 rounded-full bg-primary-container text-on-primary-container font-label-lg text-label-lg shadow-[0_0_24px_rgba(31,223,100,0.4)] hover:shadow-[0_0_32px_rgba(31,223,100,0.6)] active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[20px]">queue_music</span>
+<span>Create Your First Playlist</span>
+</button>
+</div>
+</main>
+<!-- SHARED COMPONENT: BottomNavBar -->
+<!-- Destination Rule: Top-level ecosystem screen. Tab active: 'Library' exactly matches intent. -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-2 py-2 h-16 pb-safe bg-surface-container-lowest/90 dark:bg-surface-container-lowest/90 backdrop-blur-2xl shadow-[0_-8px_32px_rgba(0,0,0,0.7)] max-w-md mx-auto right-0">
+<!-- Home -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant gap-0.5 opacity-60 hover:text-primary dark:hover:text-primary transition-colors duration-200 active:scale-90 transition-transform duration-150" href="#home">
+<span class="material-symbols-outlined text-[22px]">home</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider">Home</span>
+</a>
+<!-- Explore -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant gap-0.5 opacity-60 hover:text-primary dark:hover:text-primary transition-colors duration-200 active:scale-90 transition-transform duration-150" href="#explore">
+<span class="material-symbols-outlined text-[22px]">explore</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider">Explore</span>
+</a>
+<!-- Library (ACTIVE STATE: Exact Semantic Match) -->
+<a class="flex flex-col items-center justify-center text-primary dark:text-primary gap-0.5 active:scale-90 transition-transform duration-150" href="#library">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">library_music</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider font-bold">Library</span>
+</a>
+<!-- Playlists -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant gap-0.5 opacity-60 hover:text-primary dark:hover:text-primary transition-colors duration-200 active:scale-90 transition-transform duration-150" href="#playlists">
+<span class="material-symbols-outlined text-[22px]">queue_music</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider">Playlists</span>
+</a>
+<!-- Profile -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant gap-0.5 opacity-60 hover:text-primary dark:hover:text-primary transition-colors duration-200 active:scale-90 transition-transform duration-150" href="#profile">
+<span class="material-symbols-outlined text-[22px]">person</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider">Profile</span>
+</a>
+</nav>
+</div>
+</body></html>

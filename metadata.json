@@ -1,0 +1,7 @@
+{
+  "name": "Veyra",
+  "description": "Premium music streaming app featuring Tamil & regional hits, 18 aesthetic themes, interactive audio waveform player, synced karaoke lyrics, and playlists.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+

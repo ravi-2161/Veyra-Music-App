@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>VEYRA - Sign Up</title>
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Plus Jakarta Sans Font -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "error": "#ffb4ab",
+            "on-error": "#690005",
+            "on-background": "#e7e0e9",
+            "on-secondary": "#003824",
+            "primary": "#4dfd7d",
+            "primary-container": "#1fdf64",
+            "on-surface-variant": "#bbcbb8",
+            "surface": "#141219",
+            "surface-bright": "#3b383f",
+            "background": "#141219",
+            "surface-container-high": "#2b2930",
+            "secondary-fixed-dim": "#4edea3",
+            "secondary-container": "#00a572",
+            "secondary-fixed": "#6ffbbe",
+            "surface-tint": "#29e468",
+            "on-primary-fixed-variant": "#00531f",
+            "secondary": "#4edea3",
+            "on-surface": "#e7e0e9",
+            "on-secondary-fixed-variant": "#005236",
+            "error-container": "#93000a",
+            "primary-fixed-dim": "#29e468",
+            "inverse-primary": "#006e2c",
+            "on-tertiary-fixed-variant": "#653e00",
+            "inverse-surface": "#e7e0e9",
+            "surface-container": "#211e25",
+            "tertiary-container": "#ffb34e",
+            "outline": "#859583",
+            "on-primary-container": "#005d24",
+            "surface-container-lowest": "#0f0d13",
+            "surface-container-highest": "#36333a",
+            "on-primary": "#003913",
+            "on-tertiary-container": "#714600",
+            "on-secondary-container": "#00311f",
+            "surface-variant": "#36333a",
+            "inverse-on-surface": "#322f36",
+            "outline-variant": "#3c4a3c",
+            "surface-dim": "#141219",
+            "tertiary-fixed-dim": "#ffb95f",
+            "on-error-container": "#ffdad6",
+            "tertiary-fixed": "#ffddb8",
+            "on-tertiary": "#472a00",
+            "on-tertiary-fixed": "#2a1700",
+            "surface-container-low": "#1d1a21",
+            "primary-fixed": "#68ff89",
+            "tertiary": "#ffd7ab",
+            "on-secondary-fixed": "#002113",
+            "on-primary-fixed": "#002108"
+          },
+          "borderRadius": {
+            "DEFAULT": "1rem",
+            "lg": "2rem",
+            "xl": "3rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-2xl": "3rem",
+            "margin-mobile": "1rem",
+            "space-xs": "0.25rem",
+            "gutter-mobile": "0.75rem",
+            "gutter": "1rem",
+            "space-md": "1rem",
+            "space-lg": "1.5rem",
+            "space-xl": "2rem",
+            "margin": "1.25rem",
+            "space-sm": "0.5rem"
+          },
+          "fontFamily": {
+            "headline-md": ["Plus Jakarta Sans"],
+            "label-lg": ["Plus Jakarta Sans"],
+            "display": ["Plus Jakarta Sans"],
+            "body-sm": ["Plus Jakarta Sans"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "headline-lg-mobile": ["Plus Jakarta Sans"],
+            "label-sm": ["Plus Jakarta Sans"],
+            "label-md": ["Plus Jakarta Sans"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "tamil-headline": ["Plus Jakarta Sans"],
+            "tamil-body": ["Plus Jakarta Sans"],
+            "body-md": ["Plus Jakarta Sans"],
+            "headline-lg": ["Plus Jakarta Sans"]
+          },
+          "fontSize": {
+            "headline-md": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "700" }],
+            "display": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.03em", "fontWeight": "800" }],
+            "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }],
+            "headline-sm": ["17px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "headline-lg-mobile": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "tamil-headline": ["22px", { "lineHeight": "32px", "fontWeight": "700" }],
+            "tamil-body": ["14px", { "lineHeight": "22px", "fontWeight": "400" }],
+            "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "headline-lg": ["30px", { "lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface-container-lowest text-on-surface antialiased min-h-screen flex items-center justify-center p-0 selection:bg-primary selection:text-on-primary">
+<!-- Mobile Screen Container matching Screen 3: Sign Up Page -->
+<main class="relative w-full max-w-[420px] min-h-screen md:min-h-[880px] bg-surface flex flex-col justify-between overflow-hidden px-margin-mobile py-6 shadow-[0_25px_60px_-15px_rgba(0,0,0,0.9)] md:rounded-[2.5rem] border border-outline-variant/30">
+<!-- Atmospheric Bioluminescent Background Glows -->
+<div class="pointer-events-none absolute -top-28 left-1/2 -translate-x-1/2 w-80 h-80 bg-primary/10 rounded-full blur-[100px]"></div>
+<div class="pointer-events-none absolute bottom-10 left-1/2 -translate-x-1/2 w-64 h-64 bg-secondary-container/10 rounded-full blur-[90px]"></div>
+<!-- Top Status Bar & Header Layout -->
+<header class="relative z-10 w-full flex flex-col items-center pt-2">
+<!-- Status bar icons mockup -->
+<div class="w-full flex justify-between items-center px-2 text-on-surface-variant font-label-md text-label-md mb-6">
+<span class="font-bold tracking-tight text-on-surface">9:41</span>
+<div class="flex items-center gap-1.5 opacity-90 text-on-surface">
+<span class="material-symbols-outlined text-[15px]" data-icon="signal_cellular_alt">signal_cellular_alt</span>
+<span class="material-symbols-outlined text-[15px]" data-icon="wifi">wifi</span>
+<span class="material-symbols-outlined text-[17px]" data-icon="battery_full">battery_full</span>
+</div>
+</div>
+<!-- VEYRA Glowing Emblem & Branding (Temple Gopuram + Veena / Musical Clef motif) -->
+<div class="flex flex-col items-center mt-2 group cursor-pointer">
+<div class="relative w-20 h-20 flex items-center justify-center">
+<!-- Subtle ambient glow aura behind logo -->
+<div class="absolute inset-0 bg-primary/20 rounded-full blur-xl animate-pulse"></div>
+<!-- Gopuram Silhouette & V Veena Musical Note Motif (SVG Vector) -->
+<svg class="relative w-16 h-16 drop-shadow-[0_0_16px_rgba(31,223,100,0.55)] transition-transform duration-300 group-hover:scale-105" fill="none" viewbox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+<!-- Gopuram Temple Apex Tiers -->
+<path d="M50 8 L53 14 H47 L50 8 Z" fill="#4dfd7d"></path>
+<path d="M46 16 H54 L55 21 H45 L46 16 Z" fill="#29e468"></path>
+<path d="M44 23 H56 L58 29 H42 L44 23 Z" fill="#1fdf64"></path>
+<path d="M41 31 H59 L61 38 H39 L41 31 Z" fill="#1fdf64" opacity="0.9"></path>
+<!-- Mystic Aureole Ring -->
+<circle cx="50" cy="46" opacity="0.45" r="32" stroke="#4dfd7d" stroke-dasharray="3 3" stroke-width="1.75"></circle>
+<!-- Dynamic Geometric 'V' Stem converging with musical veena node -->
+<path d="M22 36 L48 84 C49.2 86 51.5 86 52.4 84 L78 36 C79 34 77.8 32 75.8 32 H66.5 C65.2 32 64.1 32.8 63.5 34 L50.2 65 L36.5 34 C35.9 32.8 34.8 32 33.5 32 H24.2 C22.2 32 21 34 22 36 Z" fill="url(#veyraGrad)"></path>
+<!-- Swirling Musical Note / Veena Tail flourish inside right wing -->
+<path d="M64 36 C64 54 53 66 50 78 C54 75 62 66 65 52 C67 44 68 38 64 36 Z" fill="#68ff89" opacity="0.85"></path>
+<circle cx="60" cy="54" fill="#4dfd7d" r="4.5"></circle>
+<!-- Center Kolam diamond accent -->
+<path d="M50 78 L52 81 L50 84 L48 81 Z" fill="#68ff89"></path>
+<defs>
+<lineargradient gradientunits="userSpaceOnUse" id="veyraGrad" x1="20" x2="80" y1="32" y2="86">
+<stop stop-color="#68ff89"></stop>
+<stop offset="0.5" stop-color="#1fdf64"></stop>
+<stop offset="1" stop-color="#00a572"></stop>
+</lineargradient>
+</defs>
+</svg>
+</div>
+<!-- Typography Brandmark -->
+<h1 class="font-display text-headline-md tracking-[0.25em] text-primary font-extrabold uppercase mt-2">VEYRA</h1>
+<div class="flex items-center gap-2 mt-0.5">
+<span class="w-4 h-[1px] bg-primary/40"></span>
+<p class="font-label-sm text-label-sm tracking-[0.28em] text-on-surface-variant/80 uppercase">Music Lives Here</p>
+<span class="w-4 h-[1px] bg-primary/40"></span>
+</div>
+</div>
+<!-- Header Title & Subtitle -->
+<div class="text-center mt-6">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface tracking-tight">Create Your Account</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Join and explore the world of music</p>
+</div>
+</header>
+<!-- Main Registration Form -->
+<section class="relative z-10 w-full flex-1 flex flex-col justify-center my-4">
+<form class="w-full flex flex-col gap-space-sm" id="signup-form" onsubmit="event.preventDefault();">
+<!-- Input 1: Full Name -->
+<div class="relative flex items-center bg-surface-container/80 backdrop-blur-xl border border-outline-variant/40 rounded-full px-4 py-3 transition-all duration-200 focus-within:border-primary focus-within:ring-1 focus-within:ring-primary/40">
+<span class="material-symbols-outlined text-on-surface-variant text-[20px] mr-3 select-none" data-icon="person">person</span>
+<input class="w-full bg-transparent border-0 p-0 text-on-surface placeholder:text-on-surface-variant/60 font-body-md text-body-md focus:ring-0 focus:outline-none" name="name" placeholder="Full Name" required="" type="text"/>
+</div>
+<!-- Input 2: Email or phone number -->
+<div class="relative flex items-center bg-surface-container/80 backdrop-blur-xl border border-outline-variant/40 rounded-full px-4 py-3 transition-all duration-200 focus-within:border-primary focus-within:ring-1 focus-within:ring-primary/40">
+<span class="material-symbols-outlined text-on-surface-variant text-[20px] mr-3 select-none" data-icon="mail">mail</span>
+<input class="w-full bg-transparent border-0 p-0 text-on-surface placeholder:text-on-surface-variant/60 font-body-md text-body-md focus:ring-0 focus:outline-none" name="identity" placeholder="Email or phone number" required="" type="text"/>
+</div>
+<!-- Input 3: Password with toggle -->
+<div class="relative flex items-center bg-surface-container/80 backdrop-blur-xl border border-outline-variant/40 rounded-full px-4 py-3 transition-all duration-200 focus-within:border-primary focus-within:ring-1 focus-within:ring-primary/40">
+<span class="material-symbols-outlined text-on-surface-variant text-[20px] mr-3 select-none" data-icon="lock">lock</span>
+<input class="w-full bg-transparent border-0 p-0 text-on-surface placeholder:text-on-surface-variant/60 font-body-md text-body-md focus:ring-0 focus:outline-none" id="password-input" name="password" placeholder="Password" required="" type="password"/>
+<button aria-label="Toggle password visibility" class="text-on-surface-variant hover:text-primary transition-colors focus:outline-none flex items-center justify-center p-1" id="password-toggle" type="button">
+<span class="material-symbols-outlined text-[20px]" data-icon="visibility_off" id="password-toggle-icon">visibility_off</span>
+</button>
+</div>
+<!-- Checkbox: Terms & Privacy Policy -->
+<div class="flex items-center gap-2.5 px-1.5 py-1">
+<label class="relative flex items-center cursor-pointer select-none">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-5 h-5 rounded-md border border-outline-variant/70 peer-checked:bg-primary-container peer-checked:border-primary-container flex items-center justify-center transition-all duration-200">
+<span class="material-symbols-outlined text-on-primary text-[15px] font-bold" data-icon="check">check</span>
+</div>
+</label>
+<p class="font-body-sm text-body-sm text-on-surface-variant select-none leading-none">
+            I agree to the 
+            <a class="text-primary hover:underline font-semibold transition-colors" href="#">Terms</a> &amp; 
+            <a class="text-primary hover:underline font-semibold transition-colors" href="#">Privacy Policy</a>
+</p>
+</div>
+<!-- Neon Green Pill CTA: Sign Up -->
+<button class="w-full mt-2 h-12 rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg font-bold flex items-center justify-center tracking-wide shadow-[0_0_24px_rgba(31,223,100,0.35)] hover:shadow-[0_0_30px_rgba(31,223,100,0.55)] active:scale-[0.98] transition-all duration-200" type="submit">
+          Sign Up
+        </button>
+<!-- Divider with subtle linework -->
+<div class="relative flex items-center justify-center my-3">
+<div class="w-full border-t border-outline-variant/30"></div>
+<span class="absolute bg-surface px-4 font-label-sm text-label-sm text-on-surface-variant/70 tracking-widest uppercase">OR</span>
+</div>
+<!-- Secondary Button: Continue with Google -->
+<button class="w-full h-12 rounded-full bg-surface-container/70 border border-outline-variant/40 hover:border-outline-variant/80 active:scale-[0.98] flex items-center justify-center gap-3 transition-all duration-200 group" type="button">
+<!-- Google G Logo SVG -->
+<svg class="w-5 h-5 transition-transform duration-200 group-hover:scale-105" viewbox="0 0 24 24">
+<path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"></path>
+<path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"></path>
+<path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z" fill="#FBBC05"></path>
+<path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z" fill="#EA4335"></path>
+</svg>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">Continue with Google</span>
+</button>
+</form>
+</section>
+<!-- Footer Note -->
+<footer class="relative z-10 w-full text-center pb-2 pt-2">
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+        Already have an account? 
+        <a class="text-primary hover:text-primary-fixed font-bold tracking-tight ml-1 hover:underline transition-colors" href="#">Sign In</a>
+</p>
+<!-- Safe Area Indicator bar -->
+<div class="w-32 h-1 bg-on-surface-variant/20 rounded-full mx-auto mt-4"></div>
+</footer>
+</main>
+<!-- Interactive Logic for Password Toggle -->
+<script>
+    const passwordInput = document.getElementById('password-input');
+    const passwordToggle = document.getElementById('password-toggle');
+    const toggleIcon = document.getElementById('password-toggle-icon');
+
+    if (passwordToggle && passwordInput && toggleIcon) {
+      passwordToggle.addEventListener('click', () => {
+        const isPassword = passwordInput.getAttribute('type') === 'password';
+        passwordInput.setAttribute('type', isPassword ? 'text' : 'password');
+        toggleIcon.textContent = isPassword ? 'visibility' : 'visibility_off';
+      });
+    }
+  </script>
+</body></html>

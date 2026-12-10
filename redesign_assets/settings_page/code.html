@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>VEYRA - Settings</title>
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Plus Jakarta Sans Font -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-tertiary": "#472a00",
+            "secondary-fixed": "#6ffbbe",
+            "on-primary-fixed-variant": "#00531f",
+            "primary-fixed": "#68ff89",
+            "tertiary-container": "#ffb34e",
+            "on-tertiary-container": "#714600",
+            "inverse-surface": "#e7e0e9",
+            "surface-bright": "#3b383f",
+            "on-primary-fixed": "#002108",
+            "primary-container": "#1fdf64",
+            "on-primary-container": "#005d24",
+            "primary-fixed-dim": "#29e468",
+            "on-secondary-container": "#00311f",
+            "surface-container-low": "#1d1a21",
+            "surface-container": "#211e25",
+            "on-primary": "#003913",
+            "on-surface-variant": "#bbcbb8",
+            "on-tertiary-fixed": "#2a1700",
+            "on-secondary": "#003824",
+            "surface-container-high": "#2b2930",
+            "on-tertiary-fixed-variant": "#653e00",
+            "inverse-primary": "#006e2c",
+            "surface-dim": "#141219",
+            "on-secondary-fixed": "#002113",
+            "primary": "#4dfd7d",
+            "secondary-container": "#00a572",
+            "on-background": "#e7e0e9",
+            "surface": "#141219",
+            "tertiary-fixed-dim": "#ffb95f",
+            "on-error": "#690005",
+            "on-secondary-fixed-variant": "#005236",
+            "inverse-on-surface": "#322f36",
+            "surface-container-highest": "#36333a",
+            "error": "#ffb4ab",
+            "outline": "#859583",
+            "surface-variant": "#36333a",
+            "surface-tint": "#29e468",
+            "background": "#141219",
+            "outline-variant": "#3c4a3c",
+            "secondary": "#4edea3",
+            "tertiary": "#ffd7ab",
+            "on-error-container": "#ffdad6",
+            "tertiary-fixed": "#ffddb8",
+            "on-surface": "#e7e0e9",
+            "surface-container-lowest": "#0f0d13",
+            "secondary-fixed-dim": "#4edea3",
+            "error-container": "#93000a"
+          },
+          "borderRadius": {
+            "DEFAULT": "1rem",
+            "lg": "2rem",
+            "xl": "3rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xs": "0.25rem",
+            "space-xl": "2rem",
+            "space-lg": "1.5rem",
+            "gutter-mobile": "0.75rem",
+            "margin": "1.25rem",
+            "space-2xl": "3rem",
+            "gutter": "1rem",
+            "margin-mobile": "1rem",
+            "space-md": "1rem",
+            "space-sm": "0.5rem"
+          },
+          "fontFamily": {
+            "label-md": ["Plus Jakarta Sans"],
+            "tamil-headline": ["Plus Jakarta Sans"],
+            "label-lg": ["Plus Jakarta Sans"],
+            "headline-lg-mobile": ["Plus Jakarta Sans"],
+            "label-sm": ["Plus Jakarta Sans"],
+            "display": ["Plus Jakarta Sans"],
+            "headline-lg": ["Plus Jakarta Sans"],
+            "body-sm": ["Plus Jakarta Sans"],
+            "headline-md": ["Plus Jakarta Sans"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "tamil-body": ["Plus Jakarta Sans"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "body-md": ["Plus Jakarta Sans"]
+          },
+          "fontSize": {
+            "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600"}],
+            "tamil-headline": ["22px", {"lineHeight": "32px", "fontWeight": "700"}],
+            "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "700"}],
+            "headline-lg-mobile": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+            "label-sm": ["10px", {"lineHeight": "14px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+            "display": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.03em", "fontWeight": "800"}],
+            "headline-lg": ["30px", {"lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+            "body-sm": ["12px", {"lineHeight": "16px", "fontWeight": "400"}],
+            "headline-md": ["20px", {"lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+            "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+            "tamil-body": ["14px", {"lineHeight": "22px", "fontWeight": "400"}],
+            "headline-sm": ["17px", {"lineHeight": "24px", "fontWeight": "600"}],
+            "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      background-color: #0D0B11;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      line-height: 1;
+      display: inline-block;
+    }
+    .material-symbols-outlined.fill {
+      font-variation-settings: 'FILL' 1;
+    }
+    .glass-card {
+      background: rgba(22, 19, 29, 0.65);
+      backdrop-filter: blur(24px);
+      -webkit-backdrop-filter: blur(24px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .glow-neon {
+      box-shadow: 0 0 24px rgba(31, 223, 100, 0.25);
+    }
+  </style>
+</head>
+<body class="bg-surface-dim text-on-surface min-h-screen flex justify-center selection:bg-primary-container selection:text-on-primary-container">
+<!-- Mobile Viewport Container (390px Max Canvas) -->
+<div class="relative w-full max-w-[390px] min-h-screen bg-surface-dim flex flex-col pb-36 overflow-x-hidden shadow-2xl">
+<!-- Ambient Radial Atmospheric Backing -->
+<div class="absolute -top-16 -left-16 w-72 h-72 bg-primary/10 rounded-full blur-[140px] pointer-events-none"></div>
+<div class="absolute top-[420px] -right-20 w-80 h-80 bg-secondary-container/10 rounded-full blur-[160px] pointer-events-none"></div>
+<!-- Top App Header / Bar (Settings Focused) -->
+<header class="sticky top-0 z-40 w-full h-14 bg-surface/80 backdrop-blur-xl flex items-center justify-between px-margin-mobile shadow-none">
+<button aria-label="Go Back" class="flex items-center justify-center w-10 h-10 rounded-full text-on-surface hover:text-primary transition-colors active:scale-95" type="button">
+<span class="material-symbols-outlined text-[24px]">arrow_back</span>
+</button>
+<div class="flex items-center space-x-1.5">
+<span class="material-symbols-outlined text-primary text-[20px]" data-icon="graphic_eq">graphic_eq</span>
+<h1 class="font-headline-md text-headline-md tracking-tight text-on-surface font-bold">Settings</h1>
+</div>
+<button aria-label="Search Settings" class="flex items-center justify-center w-10 h-10 rounded-full text-on-surface-variant hover:text-primary transition-colors active:scale-95" type="button">
+<span class="material-symbols-outlined text-[22px]">search</span>
+</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 px-margin-mobile pt-space-md flex flex-col gap-space-lg">
+<!-- Bento-Profile Card: User Context Hero & Quick Plan Status -->
+<section class="glass-card rounded-DEFAULT p-space-md relative overflow-hidden flex items-center justify-between border border-outline-variant/30">
+<div class="flex items-center gap-3.5 z-10">
+<div class="relative">
+<img alt="Profile Avatar" class="w-14 h-14 rounded-full object-cover ring-2 ring-primary/40" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEONlBmuE3HxXfv5VgYhaH7pz9XxdqhgtZKab_BLeeDuPZ3Zvrv-lSYhH1vjVeNdGKhB7hYk6eKpuLx_sFI_BH-I6IWiRZuEh6k5hTv7wGzSFk8QQ5rwzm9Vu3GsgSN1lTGK1hVbtyUQRjZjl5UOsyKLYnus19IWaWzgh_pSXbihAqk2jwwprovX1kWTmbgvSCutGD6JgbYv7qeN2YG-kyHlTnV6ncrSfBC2DyTpoRdMF8pklVTHSqgyqzP2EirIDe9w"/>
+<span class="absolute bottom-0 right-0 w-3.5 h-3.5 bg-primary rounded-full ring-2 ring-surface-dim"></span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5">
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">Anirudh R.</span>
+<span class="material-symbols-outlined text-primary text-[16px] fill" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">ani.sound@veyra.fm</span>
+<div class="mt-1 flex items-center gap-1.5">
+<span class="px-2 py-0.5 rounded-full bg-primary-container/20 text-primary font-label-sm text-label-sm uppercase tracking-wider font-bold">Audiophile Pro</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">• FLAC 24-bit</span>
+</div>
+</div>
+</div>
+<button class="z-10 w-8 h-8 rounded-full bg-surface-container-high/60 flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors active:scale-95" type="button">
+<span class="material-symbols-outlined text-[20px]">chevron_right</span>
+</button>
+<!-- Subtle geometric Kolam linework motif accent in background -->
+<div class="absolute -right-6 -bottom-6 w-24 h-24 border border-primary/10 rounded-full pointer-events-none"></div>
+</section>
+<!-- Settings Sections Hierarchy -->
+<div class="flex flex-col gap-space-md">
+<!-- Group: Account & Identity -->
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-bold px-1 mb-2 block">Identity &amp; Access</span>
+<div class="glass-card rounded-DEFAULT overflow-hidden border border-outline-variant/30 divide-y divide-outline-variant/20">
+<!-- Account -->
+<button class="w-full px-space-md py-3.5 flex items-center justify-between text-left hover:bg-surface-container-high/40 transition-colors active:scale-[0.99]" type="button">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">person</span>
+</div>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md text-on-surface font-semibold">Account</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Security, credentials &amp; active devices</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">chevron_right</span>
+</button>
+<!-- Language Preference -->
+<button class="w-full px-space-md py-3.5 flex items-center justify-between text-left hover:bg-surface-container-high/40 transition-colors active:scale-[0.99]" type="button">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-surface-container-high flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">translate</span>
+</div>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md text-on-surface font-semibold">Language Preference</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Display &amp; lyrics typography</span>
+</div>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="font-label-md text-label-md text-primary font-bold">Tamil (தமிழ்)</span>
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">chevron_right</span>
+</div>
+</button>
+</div>
+</div>
+<!-- Group: Experience & Audio Engine -->
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-bold px-1 mb-2 block">Sound &amp; Broadcast</span>
+<div class="glass-card rounded-DEFAULT overflow-hidden border border-outline-variant/30 divide-y divide-outline-variant/20">
+<!-- Playback -->
+<button class="w-full px-space-md py-3.5 flex items-center justify-between text-left hover:bg-surface-container-high/40 transition-colors active:scale-[0.99]" type="button">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">tune</span>
+</div>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md text-on-surface font-semibold">Playback &amp; Acoustics</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Lossless streaming, Veena EQ profile</span>
+</div>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="font-label-sm text-label-sm text-primary px-2 py-0.5 rounded-full bg-primary/10 font-semibold">96kHz</span>
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">chevron_right</span>
+</div>
+</button>
+<!-- Notifications -->
+<button class="w-full px-space-md py-3.5 flex items-center justify-between text-left hover:bg-surface-container-high/40 transition-colors active:scale-[0.99]" type="button">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-surface-container-high flex items-center justify-center text-tertiary-container">
+<span class="material-symbols-outlined text-[20px]">notifications</span>
+</div>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md text-on-surface font-semibold">Notifications</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Drops, artist podcasts &amp; live concerts</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">chevron_right</span>
+</button>
+<!-- Data & Storage -->
+<button class="w-full px-space-md py-3.5 flex items-center justify-between text-left hover:bg-surface-container-high/40 transition-colors active:scale-[0.99]" type="button">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-surface-container-high flex items-center justify-center text-secondary-fixed">
+<span class="material-symbols-outlined text-[20px]">hard_drive</span>
+</div>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md text-on-surface font-semibold">Data &amp; Storage</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Cache: 1.84 GB • Offline masters</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- Group: System & Integrity -->
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-bold px-1 mb-2 block">System &amp; Compliance</span>
+<div class="glass-card rounded-DEFAULT overflow-hidden border border-outline-variant/30 divide-y divide-outline-variant/20">
+<!-- About VEYRA -->
+<button class="w-full px-space-md py-3.5 flex items-center justify-between text-left hover:bg-surface-container-high/40 transition-colors active:scale-[0.99]" type="button">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]">info</span>
+</div>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md text-on-surface font-semibold">About VEYRA</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Version 1.0.0 (Build 492) • Gopuram Sound Engine</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Log Out Button -->
+<div class="pt-space-sm flex flex-col items-center">
+<button class="w-full py-3.5 rounded-full border border-error/30 hover:border-error/60 bg-error-container/10 active:bg-error-container/20 flex items-center justify-center gap-2 text-error transition-all active:scale-[0.98]" type="button">
+<span class="material-symbols-outlined text-[18px]">logout</span>
+<span class="font-label-lg text-label-lg font-bold">Log Out of VEYRA</span>
+</button>
+<span class="font-label-sm text-label-sm text-on-surface-variant/60 mt-3 text-center">
+          Designed for Tamil &amp; South Asian Audiophiles • Mystic Modernism
+        </span>
+</div>
+</main>
+<!-- Mini-Player Floating Stage (Docked above bottom navigation) -->
+<section class="fixed bottom-16 left-0 right-0 z-40 max-w-[390px] mx-auto px-2 pointer-events-auto">
+<div class="glass-card rounded-full p-1.5 pl-2 pr-3 flex items-center justify-between shadow-[0_12px_32px_-4px_rgba(0,0,0,0.65)] border border-outline-variant/30">
+<div class="flex items-center gap-2.5 overflow-hidden">
+<div class="relative w-9 h-9 rounded-full overflow-hidden flex-shrink-0 bg-surface-container-highest">
+<img alt="Mini Track Cover" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEONlBmuE3HxXfv5VgYhaH7pz9XxdqhgtZKab_BLeeDuPZ3Zvrv-lSYhH1vjVeNdGKhB7hYk6eKpuLx_sFI_BH-I6IWiRZuEh6k5hTv7wGzSFk8QQ5rwzm9Vu3GsgSN1lTGK1hVbtyUQRjZjl5UOsyKLYnus19IWaWzgh_pSXbihAqk2jwwprovX1kWTmbgvSCutGD6JgbYv7qeN2YG-kyHlTnV6ncrSfBC2DyTpoRdMF8pklVTHSqgyqzP2EirIDe9w"/>
+<span class="absolute inset-0 bg-primary/10"></span>
+</div>
+<div class="flex flex-col truncate pr-2">
+<span class="font-label-md text-label-md text-primary font-bold truncate">Marakkuma Nenjam</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">A.R. Rahman • Lossless</span>
+</div>
+</div>
+<div class="flex items-center gap-1.5 flex-shrink-0">
+<button aria-label="Favorite" class="w-8 h-8 rounded-full flex items-center justify-center text-on-surface hover:text-primary transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px] text-primary fill" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+<button aria-label="Play/Pause" class="w-8 h-8 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center active:scale-90 transition-transform glow-neon" type="button">
+<span class="material-symbols-outlined text-[20px] fill" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</button>
+</div>
+</div>
+<!-- Hairline Mini Player Progress Indicator -->
+<div class="w-[88%] mx-auto h-[2px] bg-outline-variant/40 rounded-full -mt-0.5 overflow-hidden">
+<div class="w-2/3 h-full bg-primary rounded-full"></div>
+</div>
+</section>
+<!-- Docked BottomNavBar (Shared Component from JSON) -->
+<!-- Profile is Active item mapped correctly to Settings/Account hierarchy -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-2 py-2 h-16 pb-safe bg-surface-container-lowest/90 backdrop-blur-2xl shadow-[0_-8px_32px_rgba(0,0,0,0.7)] max-w-[390px] mx-auto border-t border-outline-variant/20">
+<!-- Home -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant gap-0.5 opacity-60 hover:text-primary transition-colors duration-200 active:scale-90" type="button">
+<span class="material-symbols-outlined text-[20px]" data-icon="home">home</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider">Home</span>
+</button>
+<!-- Explore -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant gap-0.5 opacity-60 hover:text-primary transition-colors duration-200 active:scale-90" type="button">
+<span class="material-symbols-outlined text-[20px]" data-icon="explore">explore</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider">Explore</span>
+</button>
+<!-- Library -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant gap-0.5 opacity-60 hover:text-primary transition-colors duration-200 active:scale-90" type="button">
+<span class="material-symbols-outlined text-[20px]" data-icon="library_music">library_music</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider">Library</span>
+</button>
+<!-- Playlists -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant gap-0.5 opacity-60 hover:text-primary transition-colors duration-200 active:scale-90" type="button">
+<span class="material-symbols-outlined text-[20px]" data-icon="queue_music">queue_music</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider">Playlists</span>
+</button>
+<!-- Profile (ACTIVE: Settings Screen) -->
+<button class="flex flex-col items-center justify-center text-primary gap-0.5 hover:text-primary transition-colors duration-200 active:scale-90" type="button">
+<span class="material-symbols-outlined text-[20px] fill" data-icon="person" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider font-bold">Profile</span>
+</button>
+</nav>
+</div>
+</body></html>

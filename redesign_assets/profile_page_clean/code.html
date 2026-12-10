@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>VEYRA - User Profile</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "tertiary-container": "#ffb34e",
+            "primary": "#4dfd7d",
+            "on-secondary-container": "#00311f",
+            "on-primary-fixed": "#002108",
+            "surface-dim": "#141219",
+            "inverse-on-surface": "#322f36",
+            "surface": "#141219",
+            "surface-container-high": "#2b2930",
+            "outline": "#859583",
+            "secondary-fixed-dim": "#4edea3",
+            "background": "#141219",
+            "surface-container": "#211e25",
+            "on-tertiary-container": "#714600",
+            "tertiary-fixed-dim": "#ffb95f",
+            "on-surface": "#e7e0e9",
+            "on-surface-variant": "#bbcbb8",
+            "outline-variant": "#3c4a3c",
+            "on-error": "#690005",
+            "on-error-container": "#ffdad6",
+            "surface-container-lowest": "#0f0d13",
+            "surface-tint": "#29e468",
+            "on-tertiary-fixed-variant": "#653e00",
+            "on-secondary": "#003824",
+            "surface-container-highest": "#36333a",
+            "tertiary": "#ffd7ab",
+            "surface-container-low": "#1d1a21",
+            "on-secondary-fixed": "#002113",
+            "inverse-surface": "#e7e0e9",
+            "on-tertiary": "#472a00",
+            "primary-fixed-dim": "#29e468",
+            "primary-fixed": "#68ff89",
+            "on-primary-container": "#005d24",
+            "surface-bright": "#3b383f",
+            "on-tertiary-fixed": "#2a1700",
+            "on-background": "#e7e0e9",
+            "on-primary-fixed-variant": "#00531f",
+            "surface-variant": "#36333a",
+            "secondary": "#4edea3",
+            "on-primary": "#003913",
+            "primary-container": "#1fdf64",
+            "inverse-primary": "#006e2c",
+            "error": "#ffb4ab",
+            "secondary-fixed": "#6ffbbe",
+            "tertiary-fixed": "#ffddb8",
+            "secondary-container": "#00a572",
+            "on-secondary-fixed-variant": "#005236",
+            "error-container": "#93000a"
+          },
+          "borderRadius": {
+            "DEFAULT": "1rem",
+            "lg": "2rem",
+            "xl": "3rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "space-xl": "2rem",
+            "space-lg": "1.5rem",
+            "space-2xl": "3rem",
+            "space-xs": "0.25rem",
+            "margin": "1.25rem",
+            "margin-mobile": "1rem",
+            "gutter": "1rem",
+            "space-sm": "0.5rem",
+            "gutter-mobile": "0.75rem"
+          },
+          "fontFamily": {
+            "body-md": ["Plus Jakarta Sans"],
+            "label-sm": ["Plus Jakarta Sans"],
+            "tamil-body": ["Plus Jakarta Sans"],
+            "display": ["Plus Jakarta Sans"],
+            "headline-lg-mobile": ["Plus Jakarta Sans"],
+            "headline-md": ["Plus Jakarta Sans"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "tamil-headline": ["Plus Jakarta Sans"],
+            "headline-lg": ["Plus Jakarta Sans"],
+            "body-sm": ["Plus Jakarta Sans"],
+            "label-md": ["Plus Jakarta Sans"],
+            "label-lg": ["Plus Jakarta Sans"],
+            "headline-sm": ["Plus Jakarta Sans"]
+          },
+          "fontSize": {
+            "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+            "tamil-body": ["14px", { "lineHeight": "22px", "fontWeight": "400" }],
+            "display": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.03em", "fontWeight": "800" }],
+            "headline-lg-mobile": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "headline-md": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "tamil-headline": ["22px", { "lineHeight": "32px", "fontWeight": "700" }],
+            "headline-lg": ["30px", { "lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "700" }],
+            "headline-sm": ["17px", { "lineHeight": "24px", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface min-h-screen flex flex-col font-body-md antialiased selection:bg-primary-container selection:text-on-primary-container relative pb-24 overflow-x-hidden">
+<!-- Ambient Mystic Glow (Background Base) -->
+<div class="fixed top-0 left-1/2 -translate-x-1/2 w-[340px] h-[340px] bg-primary/10 rounded-full blur-[140px] pointer-events-none -z-10"></div>
+<div class="fixed bottom-20 right-0 w-[260px] h-[260px] bg-secondary-container/10 rounded-full blur-[120px] pointer-events-none -z-10"></div>
+<!-- TopAppBar Component (from Shared Components JSON) -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-margin-mobile py-space-sm h-14 bg-surface/80 dark:bg-surface/80 backdrop-blur-xl shadow-none">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary dark:text-primary active:scale-95 transition-transform duration-150" data-icon="graphic_eq">graphic_eq</span>
+<span class="font-display text-headline-md tracking-widest text-primary dark:text-primary font-extrabold uppercase">VEYRA</span>
+</div>
+<div class="flex items-center gap-3">
+<button aria-label="Notifications" class="p-1 rounded-full text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-colors duration-200 active:scale-95">
+<span class="material-symbols-outlined text-[22px]" data-icon="notifications">notifications</span>
+</button>
+<button aria-label="Settings" class="p-1 rounded-full text-on-surface-variant hover:text-primary transition-colors duration-200 active:scale-95">
+<span class="material-symbols-outlined text-[22px]" data-icon="settings">settings</span>
+</button>
+</div>
+</header>
+<!-- Main Profile Screen Container -->
+<main class="w-full max-w-md mx-auto px-margin-mobile pt-20 flex-1 flex flex-col gap-space-lg">
+<!-- Profile Header Card (Level 1 Glass) -->
+<section class="relative flex flex-col items-center text-center p-space-lg rounded-lg bg-surface-container/60 border border-outline-variant/30 backdrop-blur-xl overflow-hidden">
+<!-- Kolam / Sacred Apex Geometry Hint -->
+<div class="absolute top-2 w-12 h-1 bg-primary/20 rounded-full"></div>
+<!-- Halo Avatar Frame -->
+<div class="relative mt-2 mb-space-md group">
+<div class="w-24 h-24 rounded-full p-1 border border-primary/40 shadow-[0_0_24px_rgba(31,223,100,0.35)] flex items-center justify-center bg-surface-container-high relative">
+<!-- Inner Placeholder Icon & Background -->
+<div class="w-full h-full rounded-full bg-surface-container-lowest flex items-center justify-center text-on-surface-variant/80 border border-outline-variant/20 overflow-hidden">
+<span class="material-symbols-outlined text-[42px] text-primary/70" data-icon="account_circle">account_circle</span>
+</div>
+<!-- Camera Overlay Badge -->
+<button class="absolute bottom-0 right-0 w-7 h-7 rounded-full bg-primary-container text-on-primary-fixed flex items-center justify-center shadow-lg active:scale-90 transition-transform duration-150">
+<span class="material-symbols-outlined text-[16px] font-bold" data-icon="photo_camera">photo_camera</span>
+</button>
+</div>
+</div>
+<!-- User Identifiers -->
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface font-bold tracking-tight">User Profile</h1>
+<p class="font-body-sm text-body-sm text-on-surface-variant font-medium mt-0.5">@username</p>
+<!-- Tier Badge -->
+<div class="mt-2.5 inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-high/90 border border-outline-variant/40">
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>
+<span class="font-label-sm text-label-sm text-primary tracking-wider uppercase">FREE LISTENER</span>
+</div>
+<!-- Action: Edit Profile Pill -->
+<div class="mt-space-md w-full flex justify-center">
+<button class="px-6 py-2 rounded-full bg-surface-container-highest/80 hover:bg-surface-bright border border-outline-variant/40 text-on-surface font-label-lg text-label-lg transition-all duration-200 active:scale-95 flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px]" data-icon="edit">edit</span>
+<span>Edit Profile</span>
+</button>
+</div>
+</section>
+<!-- Stats Row Card -->
+<section class="grid grid-cols-3 gap-2 p-space-md rounded-lg bg-surface-container/40 border border-outline-variant/20 backdrop-blur-md">
+<div class="flex flex-col items-center justify-center py-1">
+<span class="font-headline-md text-headline-md font-bold text-on-surface">0</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase mt-0.5">Playlists</span>
+</div>
+<div class="flex flex-col items-center justify-center py-1 border-x border-outline-variant/20">
+<span class="font-headline-md text-headline-md font-bold text-primary">0</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase mt-0.5">Liked Songs</span>
+</div>
+<div class="flex flex-col items-center justify-center py-1">
+<span class="font-headline-md text-headline-md font-bold text-on-surface">0</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase mt-0.5">Followers</span>
+</div>
+</section>
+<!-- Account & Preferences Section -->
+<section class="flex flex-col gap-space-xs">
+<div class="px-1 flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant tracking-wider uppercase font-semibold">Account &amp; Settings</span>
+<span class="w-2 h-2 rounded-full bg-primary/40"></span>
+</div>
+<!-- Bento-style Setting Stack -->
+<div class="rounded-lg bg-surface-container/50 border border-outline-variant/30 backdrop-blur-xl overflow-hidden divide-y divide-outline-variant/20">
+<!-- Firebase Account Item -->
+<div class="p-space-md flex items-center justify-between hover:bg-surface-container-high/40 transition-colors cursor-pointer active:bg-surface-container-high/60">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]" data-icon="cloud">cloud</span>
+</div>
+<div class="flex flex-col text-left">
+<span class="font-body-md text-body-md font-semibold text-on-surface">Firebase Account</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Not connected</span>
+</div>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-primary-container/20 text-primary border border-primary/30 font-label-sm text-label-sm uppercase">Connect</span>
+</div>
+<!-- Language Preference Item -->
+<div class="p-space-md flex items-center justify-between hover:bg-surface-container-high/40 transition-colors cursor-pointer active:bg-surface-container-high/60">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-surface-container-high flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]" data-icon="translate">translate</span>
+</div>
+<div class="flex flex-col text-left">
+<span class="font-body-md text-body-md font-semibold text-on-surface">Language Preference</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">English / தமிழ் (Select)</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]" data-icon="chevron_right">chevron_right</span>
+</div>
+<!-- Notifications Item (Toggle Switch ON) -->
+<div class="p-space-md flex items-center justify-between hover:bg-surface-container-high/40 transition-colors">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-surface-container-high flex items-center justify-center text-tertiary-fixed-dim">
+<span class="material-symbols-outlined text-[20px]" data-icon="notifications_active">notifications_active</span>
+</div>
+<div class="flex flex-col text-left">
+<span class="font-body-md text-body-md font-semibold text-on-surface">Notifications</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Push alerts for new releases</span>
+</div>
+</div>
+<!-- Native Aesthetic Neon Toggle (ON state) -->
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-surface-dim after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-surface-dim after:border-surface after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary-container peer-checked:shadow-[0_0_12px_rgba(31,223,100,0.4)]"></div>
+</label>
+</div>
+<!-- Audio & Equalizer Item -->
+<div class="p-space-md flex items-center justify-between hover:bg-surface-container-high/40 transition-colors cursor-pointer active:bg-surface-container-high/60">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]" data-icon="equalizer">equalizer</span>
+</div>
+<div class="flex flex-col text-left">
+<span class="font-body-md text-body-md font-semibold text-on-surface">Audio &amp; Equalizer</span>
+<span class="font-body-sm text-body-sm text-primary font-medium">Lossless FLAC (24-bit/96kHz)</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]" data-icon="chevron_right">chevron_right</span>
+</div>
+<!-- Help & Support Item -->
+<div class="p-space-md flex items-center justify-between hover:bg-surface-container-high/40 transition-colors cursor-pointer active:bg-surface-container-high/60">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]" data-icon="contact_support">contact_support</span>
+</div>
+<div class="flex flex-col text-left">
+<span class="font-body-md text-body-md font-semibold text-on-surface">Help &amp; Support</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">FAQ, Community &amp; Feedback</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]" data-icon="chevron_right">chevron_right</span>
+</div>
+</div>
+</section>
+<!-- Acoustic Tuning Card at Bottom -->
+<section class="p-space-md rounded-lg bg-surface-container/60 border border-outline-variant/30 backdrop-blur-xl relative overflow-hidden flex items-center justify-between">
+<div class="flex items-center gap-3.5">
+<div class="w-10 h-10 rounded-full bg-primary/10 border border-primary/30 flex items-center justify-center text-primary shadow-[0_0_16px_rgba(31,223,100,0.2)]">
+<span class="material-symbols-outlined text-[22px]" data-icon="tune">tune</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface">Acoustic Tuning</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Default Studio Warmth</span>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary shadow-[0_0_8px_#1FDF64]"></span>
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]" data-icon="tune">tune</span>
+</div>
+</section>
+</main>
+<!-- BottomNavBar Component (from Shared Components JSON with Profile Active) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-2 py-2 h-16 pb-safe bg-surface-container-lowest/90 dark:bg-surface-container-lowest/90 backdrop-blur-2xl shadow-[0_-8px_32px_rgba(0,0,0,0.7)]">
+<!-- Home Item -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant gap-0.5 opacity-60 hover:text-primary dark:hover:text-primary transition-colors duration-200 active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined text-[22px]" data-icon="home">home</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider">Home</span>
+</a>
+<!-- Explore Item -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant gap-0.5 opacity-60 hover:text-primary dark:hover:text-primary transition-colors duration-200 active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined text-[22px]" data-icon="explore">explore</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider">Explore</span>
+</a>
+<!-- Library Item -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant gap-0.5 opacity-60 hover:text-primary dark:hover:text-primary transition-colors duration-200 active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined text-[22px]" data-icon="library_music">library_music</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider">Library</span>
+</a>
+<!-- Playlists Item -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant gap-0.5 opacity-60 hover:text-primary dark:hover:text-primary transition-colors duration-200 active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined text-[22px]" data-icon="queue_music">queue_music</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider">Playlists</span>
+</a>
+<!-- Profile Item (MANDATORY ACTIVE STATE MATCHING CURRENT PAGE) -->
+<a class="flex flex-col items-center justify-center text-primary dark:text-primary gap-0.5 font-bold hover:text-primary dark:hover:text-primary transition-colors duration-200 active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined text-[22px]" data-icon="person" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider">Profile</span>
+</a>
+</nav>
+</body></html>

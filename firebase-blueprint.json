@@ -1,0 +1,53 @@
+{
+  "entities": {
+    "ArtistCache": {
+      "collection": "artists",
+      "fields": {
+        "mbid": { "type": "string", "required": true },
+        "name": { "type": "string", "required": true },
+        "sortName": { "type": "string", "required": false },
+        "country": { "type": "string", "required": false },
+        "area": { "type": "string", "required": false },
+        "artistType": { "type": "string", "required": false },
+        "disambiguation": { "type": "string", "required": false },
+        "musicbrainzUrl": { "type": "string", "required": false },
+        "lastFetchedAt": { "type": "number", "required": true },
+        "metadataVersion": { "type": "number", "required": true }
+      }
+    },
+    "ReleaseGroupCache": {
+      "collection": "artists/{mbid}/releaseGroups",
+      "fields": {
+        "mbid": { "type": "string", "required": true },
+        "title": { "type": "string", "required": true },
+        "primaryType": { "type": "string", "required": false },
+        "secondaryTypes": { "type": "list", "required": false },
+        "firstReleaseDate": { "type": "string", "required": false },
+        "artistCredit": { "type": "string", "required": false },
+        "lastFetchedAt": { "type": "number", "required": true }
+      }
+    },
+    "RecordingCache": {
+      "collection": "artists/{mbid}/recordings",
+      "fields": {
+        "mbid": { "type": "string", "required": true },
+        "title": { "type": "string", "required": true },
+        "lengthMs": { "type": "number", "required": false },
+        "artistCredit": { "type": "string", "required": false },
+        "releaseGroupMbids": { "type": "list", "required": false },
+        "lastFetchedAt": { "type": "number", "required": true }
+      }
+    },
+    "ReleaseCache": {
+      "collection": "artists/{mbid}/releases",
+      "fields": {
+        "mbid": { "type": "string", "required": true },
+        "title": { "type": "string", "required": true },
+        "date": { "type": "string", "required": false },
+        "country": { "type": "string", "required": false },
+        "trackCount": { "type": "number", "required": false },
+        "lastFetchedAt": { "type": "number", "required": true }
+      }
+    }
+  }
+}
